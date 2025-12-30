@@ -1,0 +1,44 @@
+body{
+    background-color: black;
+}
+
+#quiz-container{
+    background-color: rgb(92, 235, 192);
+    width: 50%;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 8px;
+    border: 3px solid white;
+    text-align: center;
+
+}
+
+
+.options{
+    display: flex;
+    padding: 20px 60px;
+    flex-direction: column;
+    margin: 10px;
+}
+
+.options:hover{
+    background-color: rgb(79, 182, 142);
+}
+
+.button-container{
+    display: flex;
+    justify-content: center;
+}
+
+.next-restart-button{
+    display: none;
+    padding: 10px;
+    
+
+}
+
+.next-restart-button:hover{
+    background-color: blue;
+    color: white;
+}
+
